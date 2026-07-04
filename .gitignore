@@ -1,0 +1,9 @@
+genai_env
+.genai_env
+__pycache__/
+*.__pyc 
+.vector_cache/
+data/uploads/
+vector_db/
+.idea/
+.vscode/
